@@ -1,0 +1,108 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(249, 249, 249);
+  color: black;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Contact Form Container */
+.contact-container {
+  background: #ffffff;
+  width: 90%;
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Header Text */
+.contact-container h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: rgb(26, 26, 26);
+}
+
+/* Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-top: 15px;
+  display: block;
+  color: rgb(51, 51, 51);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 10px;
+  font-size: 15px;
+  background: rgb(249, 249, 249);
+  transition: 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: rgb(76, 175, 80);
+  box-shadow: 0 0 5px rgba(76,175,80,0.4);
+  background: white;
+  outline: none;
+}
+
+/* Longer Message Box */
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Button Styling */
+.contact-form button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(76, 175, 80);
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.contact-form button:hover {
+  background: rgb(69, 160, 73);
+}
+
+.contact-form button:active {
+  transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-container {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+}

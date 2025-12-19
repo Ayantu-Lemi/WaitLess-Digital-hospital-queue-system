@@ -1,0 +1,82 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(249, 249, 249);
+  color: black;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Section Container */
+#how-it-works {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background-color: rgb(240, 248, 255);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Main Title */
+#how-it-works h1 {
+  text-align: center;
+  font-size: 32px;
+  color: rgb(26, 26, 26);
+  margin-bottom: 20px;
+}
+
+/* Intro Paragraph */
+#how-it-works > p {
+  text-align: center;
+  font-size: 16px;
+  color: rgb(85, 85, 85);
+  margin-bottom: 30px;
+}
+
+/* Subtitles */
+#how-it-works h2 {
+  font-size: 24px;
+  color: rgb(51, 51, 51);
+  margin-top: 30px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* Ordered Lists */
+#how-it-works ol {
+  margin-left: 20px;
+  margin-bottom: 20px;
+  color: rgb(85, 85, 85);
+}
+
+#how-it-works ol li {
+  margin-bottom: 12px;
+  padding: 10px;
+  background-color: rgb(245, 245, 245);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Hover effect for steps */
+#how-it-works ol li:hover {
+  transform: translateX(5px);
+  background-color: rgb(224, 247, 255);
+}
+
+/* Missed Turn Paragraphs */
+#how-it-works h2 + p,
+#how-it-works h2 + p + p {
+  font-size: 16px;
+  color: rgb(85, 85, 85);
+  margin-bottom: 15px;
+  background-color: rgb(240, 248, 255);
+  padding: 12px;
+  border-radius: 8px;
+}
